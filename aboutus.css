@@ -1,0 +1,339 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo .ticket {
+    width: 30px;
+    height: 30px;
+    background: url('assets/ticket.png') no-repeat center;
+    background-size: contain;
+}
+
+.logo .eventify {
+    font-size: 24px;
+    margin-left: 10px;
+    color: #ffcc00;
+}
+
+.navigation-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu-section a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-menu-section a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.nav-menu-section a.active {
+    background-color: #ffcc00;
+    color: #333;
+    border-radius: 5px;
+}
+.auth-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.auth-buttons a {
+    margin: 0 5px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.auth-buttons a:hover {
+    background-color: #ffcc00; 
+    color: #555; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: all 0.2s ease;
+}
+.hero-section {
+    background-image: url('assets/home.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px; /* Reduced padding for better mobile view */
+    position: relative;
+    overflow: hidden; /* Ensure the h1 is not visible before animation starts */
+}
+
+.hero-section h1 {
+    margin: 0 0 20px;
+    color: #ffffff;
+    position: relative;
+    animation: slide-in 1s ease-out forwards; /* 1s duration, ease-out timing, forwards to retain final state */
+    transform: translateY(100%); /* Start below the visible area */
+    opacity: 0; /* Start fully transparent */
+}
+
+@keyframes slide-in {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.info-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    max-width: 1220px; /* To constrain the width of the section */
+    margin: 0 auto; /* Center the section horizontally */
+}
+
+.info-heading {
+    flex: 1;
+    text-align: left; /* Align the heading to the left */
+}
+
+.info-heading h1 {
+    font-size: 48px; /* Adjust as needed */
+    font-weight: bold;
+    margin: 0;
+}
+
+.info-content {
+    flex: 2;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.info-content p {
+    margin: 0 0 20px;
+    line-height: 1.6;
+}
+
+.categories-info-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f0f0f0; /* Light grey background */
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 10px; /* Optional: adds rounded corners */
+}
+
+.text-content {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.text-content h1, .text-content h2, .text-content h3 {
+    margin: 0 0 10px;
+    color: black;
+}
+
+.text-content p {
+    margin: 0 0 20px;
+    line-height: 1.6;
+}
+
+.image-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Optional: adds rounded corners to the image */
+}
+.event-services-section {
+    text-align: center;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.event-services-section h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: inline-block;
+    width: 30%;
+    text-align: left;
+    vertical-align: top;
+    margin-bottom: 40px;
+    margin-right: 20px;   
+}
+
+.service-container h1,
+.service-container h2,
+.service-container h3 {
+    margin: 0 0 10px;
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+}
+
+.service-container img {
+    width: 100%;
+    max-height: 200px; /* Adjust as needed */
+    object-fit: cover; /* Maintain aspect ratio */
+    margin-bottom: 10px;
+}
+
+.service-container p {
+    margin: 0;
+    text-align: center;
+}
+/* .container section */
+.container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+.section {
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    margin-right: 20px; /* Add margin between sections */
+}
+.section h2{
+    color: black;
+}
+
+/* Styling for the button link */
+.button-link {
+    margin-top: auto; /* Push the button to the bottom */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; 
+}
+
+.button-link img {
+    width: 30px; /* Adjust button image size as needed */
+    margin-left: 10px; /* Add margin between text and button */
+}
+
+.newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffcc00;
+    color: black;
+    padding: 20px;
+}
+
+.newscontainer {
+    flex: 1; /* Take remaining space */
+}
+
+.subscribe-to-our-newsletter {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.newsletter-subscribe {
+    display: flex;
+    align-items: center;
+}
+
+.subscribe-input-container {
+    margin-right: 10px;
+    padding: 10px 20px;
+}
+.subscribe-button {
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.subscribe-button .subscribe {
+    color: #ffcc00;
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#scrollToTop {
+    display: none; /* Hidden by default */
+    position: fixed; /* Fixed position */
+    bottom: 20px; /* 20px from the bottom */
+    right: 20px; /* 20px from the right */
+    font: 1em sans-serif;
+    background-color: #555; /* Dark background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 15px; /* Padding */
+    font-size: 18px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 5px; /* Rounded corners */
+    z-index: 1000; /* Ensure it is above other elements */
+}
+
+#scrollToTop:hover {
+    background-color: #ffcc00; /* Change background on hover */
+    color: #555; /* Change text color on hover */
+}
+
+
+/* Slide-in animation */
+@keyframes slideInAnimation {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Slide-in class applied to containers */
+.slide-in {
+    animation: slideInAnimation 1s ease-out forwards;
+}

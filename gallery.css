@@ -1,0 +1,285 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.logo .ticket {
+  width: 30px;
+  height: 30px;
+  background: url('assets/ticket.png') no-repeat center;
+  background-size: contain;
+}
+
+.logo .eventify {
+  font-size: 24px;
+  margin-left: 10px;
+  color: #ffcc00;
+}
+
+.navigation-menu {
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu-section a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+}
+
+.nav-menu-section a:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.nav-menu-section a.active {
+  background-color: #ffcc00;
+  color: #333;
+  border-radius: 5px;
+}
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.auth-buttons a {
+  margin: 0 5px;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: #555;
+  border-radius: 5px;
+}
+
+.auth-buttons a:hover {
+  background-color: #ffcc00;
+  color: #555;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.hero-section {
+  background-image: url('assets/black-background.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  /* Reduced padding for better mobile view */
+  position: relative;
+  overflow: hidden;
+  /* Ensure the h1 is not visible before animation starts */
+}
+
+.hero-section h1 {
+  margin: 0 0 20px;
+  color: #ffffff;
+  position: relative;
+  animation: slide-in 1s ease-out forwards;
+  /* 1s duration, ease-out timing, forwards to retain final state */
+  transform: translateY(100%);
+  /* Start below the visible area */
+  opacity: 0;
+  /* Start fully transparent */
+}
+
+@keyframes slide-in {
+  0% {
+      transform: translateY(100%);
+      opacity: 0;
+  }
+  100% {
+      transform: translateY(0);
+      opacity: 1;
+  }
+}
+
+.banner {
+  text-align: center;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.button-container a {
+  color: black;
+  margin-right: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  margin: 0 10px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.button-container a.active {
+  color: #333;
+  text-decoration: underline;
+}
+
+.button-container a.active:hover {
+  color: #333;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.gallery-image {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery-image img {
+  height: 250px;
+  width: 350px;
+  transform: scale(1.0);
+  transition: transform 0.4s ease;
+}
+
+.img-box {
+  box-sizing: content-box;
+  margin: 10px;
+  height: 250px;
+  width: 350px;
+  overflow: hidden;
+  display: inline-block;
+  color: white;
+  position: relative;
+  background-color: white;
+}
+
+.caption {
+  font-weight: bold;
+  position: absolute;
+  bottom: 5px;
+  left: 20px;
+  opacity: 0.0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.transparent-box {
+  height: 250px;
+  width: 350px;
+  background-color: rgba(0, 0, 0, 0);
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: background-color 0.3s ease;
+}
+
+.img-box:hover img {
+  transform: scale(1.1);
+}
+
+.img-box:hover .transparent-box {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.img-box:hover .caption {
+  transform: translateY(-20px);
+  opacity: 1.0;
+}
+
+.img-box:hover {
+  cursor: pointer;
+}
+
+.caption>p:nth-child(2) {
+  font-size: 0.8em;
+}
+
+.opacity-low {
+  opacity: 0.5;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffcc00;
+  color: black;
+  padding: 20px;
+}
+
+.newscontainer {
+  flex: 1; /* Take remaining space */
+}
+
+.subscribe-to-our-newsletter {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.newsletter-subscribe {
+  display: flex;
+  align-items: center;
+}
+
+.subscribe-input-container {
+  margin-right: 10px;
+  padding: 10px 20px;
+}
+.subscribe-button {
+  background-color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.subscribe-button .subscribe {
+  color: #ffcc00;
+}
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#scrollToTop {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed position */
+  bottom: 20px; /* 20px from the bottom */
+  right: 20px; /* 20px from the right */
+  font: 1em sans-serif;
+  background-color: #555; /* Dark background */
+  color: white; /* White text */
+  border: none; /* Remove border */
+  padding: 10px 15px; /* Padding */
+  font-size: 18px; /* Font size */
+  cursor: pointer; /* Pointer cursor on hover */
+  border-radius: 5px; /* Rounded corners */
+  z-index: 1000; /* Ensure it is above other elements */
+}
+
+#scrollToTop:hover {
+  background-color: #ffcc00; /* Change background on hover */
+  color: #555; /* Change text color on hover */
+}

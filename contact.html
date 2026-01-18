@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+          <div class="logo">
+            <div class="ticket"></div>
+            <div class="eventify">Eventify</div>
+          </div>
+          <nav class="navigation-menu">
+            <div class="nav-menu-section">
+              <a href="Home.html" class="label-2">Home</a>
+            </div>
+            <div class="nav-menu-section">
+              <a href="gallery.html" class="label-3">Gallery</a>
+            </div>
+            <div class="nav-menu-section">
+              <a href="aboutus.html" class="label-4">About</a>
+            </div>
+            <div class="nav-menu-section">
+              <a href="contact.html" class="label-5 active">Contact</a> <!-- Add "active" class here -->
+            </div>
+          </nav>
+          <div class="auth-buttons">
+            <div class="label-button-1">
+              <a href="createEvent.html" class="label-1">Create Event</a>
+            </div>
+            <div class="account-button">
+              <a href="account.html" class="sign-up">Account</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+<!-- Hero Section -->   
+    <div class="hero-section">
+        <h1>SEND US A MESSAGE <br> LET'S GET STARTED</h1>
+    </div>
+
+<!-- Contact Form Section -->
+    <div class="contact-form-container">
+        <h2>Contact Us</h2>
+        <form action="submit_form.php" method="post" class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </div>
+
+<!-- Address and Map Section -->
+    <div class="address-container">
+        <h2>Our Address</h2>
+        <p><strong>Eventify</strong></p>
+        <p>123 Event Street, Celebration City, CA 90210, USA</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <div class="map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086581644641!2d-122.41941508468127!3d37.77492977975966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064a9bb88bb%3A0x15c41eb5f49ad6f5!2sSan+Francisco%2C+CA%2C+USA!5e0!3m2!1sen!2sin!4v1621881704440!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+    
+<!-- container section -->
+        <div class="container">
+            <div class="section">
+                <h2>WANT TO CONTACT US?</h2>
+                <p>SEND US A MESSAGE</p>
+                <p>Whether you are planning a wedding, corporate event, or a special celebration, we'd love to hear from you!</p>
+                <a href="contact.html" class="button-link">
+                    <img src="assets/next.png" alt="next">
+                </a>
+            </div>
+
+            <div class="section">
+                <h2>FROM THE Gallery</h2>
+                <p>LATEST CLICKS HERE</p>
+                <p>Take a look at our Eventify Clicks for expert tips, inspiration, and behind-the-scenes stories.</p>
+                <a href="gallery.html" class="button-link">
+                    <img src="assets/next.png" alt="next">
+                </a>
+            </div>
+
+            <div class="section">
+                <h2>Create an Event</h2>
+                <p>SIGN UP FOR AN EVENT</p>
+                <p>Sign up for our Eventify event creation to create wedding trends, planning advice, and more!</p>
+                <a href="event.html" class="button-link">
+                    <img src="assets/next.png" alt="next">
+                </a>
+            </div>
+        </div>
+
+<!-- newsletter Section -->
+        <div class="newsletter">
+            <div class="newscontainer">
+                <div class="subscribe-to-our-newsletter">Subscribe to our Newsletter</div>
+                <span class="receive-our-weekly-newsletter-updates-with-new-events-from-your-favourite-organizers-venues">
+                    Receive our weekly newsletter & updates with new events from your favourite organizers & venues.
+                </span>
+            </div>
+            <div class="newsletter-subscribe">
+                <div class="subscribe-input-container">
+                    <input type="email" id="email" placeholder="enter-your-email-address">
+                </div>
+                <div class="subscribe-button">
+                    <span class="subscribe">Subscribe</span>
+                </div>
+            </div>
+        </div> <br>   
+
+<!-- Footer Section -->  
+    <footer>
+        <div class="copyright">
+        <p>&copy; 2024 Eventify.All rights Reserved.</p>
+        </div>
+    </footer>   
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop">^</button>
+
+    <script src="contactus.js"></script>
+</body>
+</html>

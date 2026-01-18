@@ -1,0 +1,512 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo .ticket {
+    width: 30px;
+    height: 30px;
+    background: url('assets/ticket.png') no-repeat center;
+    background-size: contain;
+}
+
+.logo .eventify {
+    font-size: 24px;
+    margin-left: 10px;
+    color: #ffcc00;
+}
+
+.navigation-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu-section a {
+    margin: 0 10px;
+    color: white; 
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-menu-section a:hover {
+    color: #ffcc00;
+    text-decoration: underline;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.nav-menu-section a.active {
+    background-color: #ffcc00;
+    color: #333;
+    border-radius: 5px;
+}
+
+.auth-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.auth-buttons a {
+    margin: 0 5px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.auth-buttons a:hover {
+    background-color: #ffcc00;
+    color: #555;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+}
+
+.hero-section h1 {
+    position: absolute;
+    z-index: 2;
+    font-size: 2.5em;
+    max-width: 80%;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: translateY(-100%);
+    transition: opacity 1s, transform 1s;
+}
+
+.hero-image.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.category-list {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.category-item {
+    text-align: center;
+    cursor: pointer;
+}
+.categories h2{
+    text-align: center;
+}
+
+.category-item img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* Display image in circle */
+    transition: opacity 0.3s ease-in-out; /* Smooth transition for hover effect */
+  }
+
+.category-item img:hover {
+    opacity: 0.5; /* Fade effect on hover */
+}
+
+
+/* Container for popular events */
+.popular-events {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Event card styles */
+.event-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 10px; /* Adjust padding to maintain spacing */
+}
+
+.event-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px; /* Add margin bottom for spacing */
+    width: calc(33.33% - 20px); /* Adjust width for three cards per row */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative; /* Add position for pseudo element */
+}
+
+/* Adjust width for two cards per row */
+@media (max-width: 992px) {
+    .event-card {
+        width: calc(50% - 20px);
+    }
+}
+
+/* Adjust width for one card per row */
+@media (max-width: 768px) {
+    .event-card {
+        width: calc(100% - 20px);
+    }
+}
+
+/* Image thumbnail styles */
+.thumbnail img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease; /* Smooth transition for image flip */
+}
+
+/* Details container styles */
+.details {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(146, 139, 139, 0.9); /* Semi-transparent background */
+    transform: translateY(100%); /* Initially hide details below */
+    transition: transform 0.3s ease; /* Smooth transition for details reveal */
+}
+
+/* Event card hover effect */
+.event-card:hover .details {
+    transform: translateY(0); /* Show details on hover */
+}
+
+/* Date and title container styles */
+.date-and-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align vertically */
+    margin-bottom: 10px;
+}
+
+/* Date styles */
+.date {
+    font-weight: bold;
+    color: #333;
+    background-color: #ffcc00;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Event info styles */
+.event-info {
+    text-align: center;
+}
+
+/* Event title styles */
+.event-info h3 {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+/* Ratings container styles */
+.ratings {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Stars styles */
+.stars {
+    color: #ffcc00;
+}
+
+/* Price styles */
+.price {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Description paragraph styles */
+.details p {
+    font-size: 1em;
+    color: #555;
+    margin: 10px 0 0 0;
+    text-align: center;
+}
+
+/* See more button styles */
+.see-more-button a {
+    margin: 0 5px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    background-color: #555;
+    border-radius: 5px;
+}
+
+.see-more-button a:hover {
+    background-color: #ffcc00;
+    color: #555;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+
+/* Testimonial Section */
+.testimonial-container {
+    position: relative;
+    max-width: 1200px; /* Adjust max-width as needed */
+    margin: 0 auto; /* Center the container horizontally */
+    padding: 20px;
+    text-align: center;
+}
+
+.testimonial-slide {
+    display: none;
+    text-align: center;
+    background-image: url('assets/quotes.png'); /* Set background image */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    padding: 40px; /* Add padding to ensure content is visible */
+    animation: slideInFromBottom 0.5s ease forwards; /* Animation for slide in */
+}
+
+.testimonial-slide.active {
+    display: block;
+}
+
+.testimonial-content {
+    margin-top: 50px;
+}
+
+.testimonial-content h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.testimonial-content h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.testimonial-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.testimonial-author {
+    font-style: italic;
+}
+
+.testimonial-navigation {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 36px;
+    background-color: transparent;
+    border: none;
+    color: #333;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.prev:hover, .next:hover {
+    color: #ffcc00;
+}
+
+.testimonial-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.testimonial-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.testimonial-dot.active {
+    background-color: #333;
+}
+
+/* Animation for slide in from bottom */
+@keyframes slideInFromBottom {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* .container section */
+.container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+.section {
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    margin-right: 20px; /* Add margin between sections */
+}
+
+/* Styling for the button link */
+.button-link {
+    margin-top: auto; /* Push the button to the bottom */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; 
+}
+
+.button-link img {
+    width: 30px; /* Adjust button image size as needed */
+    margin-left: 10px; /* Add margin between text and button */
+}
+
+.newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffcc00;
+    color: black;
+    padding: 20px;
+}
+
+.newscontainer {
+    flex: 1; /* Take remaining space */
+}
+
+.subscribe-to-our-newsletter {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.newsletter-subscribe {
+    display: flex;
+    align-items: center;
+}
+
+.subscribe-input-container {
+    margin-right: 10px;
+    padding: 10px 20px;
+}
+.subscribe-button {
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.subscribe-button .subscribe {
+    color: #ffcc00;
+}
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#scrollToTop {
+    display: none; /* Hidden by default */
+    position: fixed; /* Fixed position */
+    bottom: 20px; /* 20px from the bottom */
+    right: 20px; /* 20px from the right */
+    font: 1em sans-serif;
+    background-color: #555; /* Dark background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 15px; /* Padding */
+    font-size: 18px; /* Font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 5px; /* Rounded corners */
+    z-index: 1000; /* Ensure it is above other elements */
+}
+
+#scrollToTop:hover {
+    background-color: #ffcc00; /* Change background on hover */
+    color: #555; /* Change text color on hover */
+}
+
+
+/* CSS for slide-in animation */
+@keyframes slideInFromBottom {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.slide-from-bottom {
+    opacity: 0; /* Initially hidden */
+}
+
+/* Apply animation to elements when they enter the viewport */
+.slide {
+    animation: slideInFromBottom 1s ease forwards;
+    opacity: 1;
+}
+
